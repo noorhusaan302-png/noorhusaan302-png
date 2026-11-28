@@ -5,7 +5,7 @@ CS student at George Mason University ('28) working on systems programming in C,
 **Open to Summer 2027 software engineering internships.**
 
 ### 🚧 Currently Building
-- **Resume-Matcher-Engine** – a resume-to-job matcher on an inference engine written from scratch in C++ and CUDA. Runs MiniLM and GPT-2 from their original weights with custom GPU kernels (43x faster for MiniLM, 9.2x for GPT-2, vs one CPU thread on a Tesla T4), checked against PyTorch, with a scoring model trained in the repo. Website coming soon so anyone can try it.
+- **Resume-Matcher-Engine** – a resume-to-job matcher on an inference engine written from scratch in C++ and CUDA. MiniLM embeddings score how well each resume matches each job, using a scoring model trained in the repo. GPT-2 also runs on the engine for text generation. Both load from their original weights with custom GPU kernels (43x faster for MiniLM, 9.2x for GPT-2, vs one CPU thread on a Tesla T4), and outputs are checked against PyTorch.
 
 ### 🛠 Tech Stack
 - **Languages:** C, C++, Java, Python, SQL, CUDA, JavaScript, Bash
