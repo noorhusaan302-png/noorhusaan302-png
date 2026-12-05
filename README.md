@@ -11,4 +11,6 @@ I build low-level systems and AI infrastructure, the kind of code that runs clos
 
 `C` `C++` `CUDA` `Python` `Java` `SQL` · inference performance · caching · concurrency · LLM tooling
 
+#### Projects, resume and everything else are on my portfolio
+
 [Portfolio](https://noorhusaan302-png.github.io/noor-portfolio) · [LinkedIn](https://www.linkedin.com/in/muhammad-noor-ul-hassan-butt-84a553383/)
