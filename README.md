@@ -1,28 +1,16 @@
-<div align="center">
+## Hey, I'm Noor
 
-# Muhammad Noor Ul Hassan Butt
+I build low-level systems and AI infrastructure, the kind of code that runs close to the GPU and the network.
 
-Building systems and AI infrastructure, from GPU kernels to backend services.
+**Right now**
+- 🔬 Researching AI model reliability at GMU, running fault-injection benchmarks on VLA models (NVIDIA A100, Slurm)
+- ⚙️ Building a resume-to-job matcher on my own C++/CUDA inference engine
+- 🎓 CS @ George Mason, class of '28
 
-CS @ George Mason University ('28) · Undergrad Researcher
+**What I like working on**
 
-</div>
+`C` `C++` `CUDA` `Python` `Java` `SQL` · inference performance · caching · concurrency · LLM tooling
 
----
+→ **[Projects, resume and everything else are on my portfolio](https://noorhusaan302-png.github.io/noor-portfolio)**
 
-### About
-
-I'm a CS student at George Mason who likes working close to the hardware. I've built an inference engine from scratch in C++/CUDA, multithreaded proxies in C, and LLM tooling that runs locally.
-
-I also do undergrad research on AI model reliability, running models and fault-injection benchmarks on GMU's GPU cluster (NVIDIA A100, Slurm).
-
-### What I Work On
-- Systems programming in C and C++
-- GPU inference and performance
-- Backend services and caching
-- LLM tooling and AI reliability
-### Projects & Resume
-Everything is on my portfolio: **[noorhusaan302-png.github.io/noor-portfolio](https://noorhusaan302-png.github.io/noor-portfolio)**
-
-### Connect
-LinkedIn: [muhammad-noor-ul-hassan-butt](https://www.linkedin.com/in/muhammad-noor-ul-hassan-butt-84a553383/)
+[Portfolio](https://noorhusaan302-png.github.io/noor-portfolio) · [LinkedIn](https://www.linkedin.com/in/muhammad-noor-ul-hassan-butt-84a553383/)
